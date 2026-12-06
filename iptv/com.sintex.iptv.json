@@ -1,0 +1,12 @@
+{
+  "nome": "Sintex IPTV",
+  "pacote": "com.sintex.iptv",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "url": "https://raw.githubusercontent.com/SINTEX-Dev777/sintex-downloads/main/iptv/com.sintex.iptv.apk",
+  "tamanho": 1631613,
+  "sha256": "7b03a23838f58aa3e4c0e4314de11363d93cd8ee908c0e1d684c0c22aa4cdcf3",
+  "notas": "Novo visual SINTEX, keys do SintexAuth, ajuste automático de tela, formato do vídeo e decodificação por software.",
+  "obrigatoria": true,
+  "publicadoEm": "2026-12-06T01:50:35Z"
+}
